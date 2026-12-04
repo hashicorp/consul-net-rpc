@@ -1,4 +1,2 @@
 * @hashicorp/consul-selfmanage-maintainers
 
-/.release/                           @hashicorp/team-selfmanaged-releng
-/.github/workflows/ci.yml            @hashicorp/team-selfmanaged-releng
